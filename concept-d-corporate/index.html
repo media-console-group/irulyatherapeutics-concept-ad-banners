@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>IRulya Therapeutics Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  IRulya Therapeutics Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/irulyatherapeutics-ir-concept/
+  Styled from the company's own CORPORATE website (https://irulya.com/), not the IR
+  landing page that Concepts A-C are built from: its dark header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. IRulya's build uses: 1 glow hero -> 2 mTOR section -> 3 lung split -> 4 glow footer band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". IRulya's build: glow hero, mTOR section, lung split, glow footer band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="IRulya Therapeutics Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Overview -->
+    <section class="slide i-dark" data-index="0">
+      <!-- Module: irulya.com homepage hero (indigo glow background, white uppercase H1, red rule, intro).
+           Facts: irulya.com home; Oct 9 and Nov 13, 2026 releases. -->
+      <img class="d-photo" src="assets/hero.jpg" alt="">
+      <div class="i-copy">
+        <h2>Once-daily inhaled rapamycin</h2>
+        <div class="i-rule"></div>
+        <p class="i-lead">IRulya is developing LAM-001, an investigational dry powder for serious, underserved pulmonary diseases.</p>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">3</p><p class="d-label">Phase 2 programs: PH-ILD, BOS, SAPH</p></div>
+          <div class="d-stat"><p class="d-value">1Q 2027</p><p class="d-label">BOS Phase 2 data anticipated</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: mTOR -->
+    <section class="slide i-light" data-index="1">
+      <!-- Module: homepage "Getting to the source: mTOR dysregulation" (centred navy uppercase head, body, maroon pill).
+           Facts: irulya.com home; Dec 2026 presentation via the IR page (dose, exposure; no head-to-head trial). -->
+      <div class="i-center">
+        <h2>Getting to the source: <span class="nc">m</span>TOR</h2>
+        <p>Dysfunctional mTOR signaling drives inflammation, fibrosis and remodeling across severe lung diseases. LAM-001 is designed to inhibit it in the lung while limiting systemic exposure.</p>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">20x</p><p class="d-label">Lower daily dose than oral rapamycin</p></div>
+          <div class="d-stat"><p class="d-value">&lt;1 ng/ml</p><p class="d-label">Systemic level vs 5-15 oral</p></div>
+        </div>
+        <p class="i-note">From company studies. No head-to-head trial with oral rapamycin has been run.</p>
+      </div>
+    </section>
+
+    <!-- Slide 3: Pipeline -->
+    <section class="slide i-light" data-index="2">
+      <!-- Module: homepage "A lung-targeted therapy" split (lung render, navy uppercase head) + "Current clinical trials".
+           Facts: Nov 13, 2026 release. -->
+      <img class="i-lung" src="assets/lung.jpg" alt="Lung illustration from irulya.com">
+      <div class="i-split">
+        <h2>Current clinical trials</h2>
+        <ul class="d-list">
+          <li><b>PH-ILD:</b> Phase 2b, placebo-controlled, ongoing</li>
+          <li><b>BOS:</b> Phase 2, fully enrolled; data anticipated 1Q 2027</li>
+          <li><b>SAPH:</b> Phase 2 start planned for 4Q 2026</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4: Backing -->
+    <section class="slide i-dark" data-index="3">
+      <!-- Module: the site's indigo glow footer band. Facts: Q3 10-Q (cash, orphan designations); May 18, 2026 release. -->
+      <img class="d-photo" src="assets/band.jpg" alt="">
+      <div class="i-copy">
+        <h2>Funded to advance LAM-001</h2>
+        <div class="i-rule"></div>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">$105.2M</p><p class="d-label">Cash and investments, Sep 30, 2026</p></div>
+          <div class="d-stat"><p class="d-value">$115M</p><p class="d-label">Private placement, May 2026</p></div>
+        </div>
+        <p class="i-lead">Led by Balyasny Asset Management. Orphan drug designation for BOS in the US and EU.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="IRulya Therapeutics Inc." width="75" height="28">
+    <span id="ticker">NASDAQ:&nbsp;IRLA</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: mTOR"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Clinical trials"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Backing"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>LAM-001 is investigational and not FDA-approved. Timelines are company expectations. Forward-looking statements, including trial timing and results; see SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
